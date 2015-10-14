@@ -28,3 +28,4 @@ Welcome to the rensyu wiki!
 
 1. 段落番号のネスト
  1. ネスト1
+ 1. ネスト2
